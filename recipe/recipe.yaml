@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.26.0"
+  version: "3.27.0"
 
 package:
   name: nxswriter
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/nexdatas/nxsdatawriter/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a1ca36298ecb88ca951f8af51e26e70674197cd2544361982e81557056ac1a7e
+  sha256: 90c2502b9cfdfdc86beef057ae6526a898d249be85fa2bd9c4f6d07c9c0dbef3
 
 build:
   noarch: python
